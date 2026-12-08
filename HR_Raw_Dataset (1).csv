@@ -1,0 +1,103 @@
+Employee_ID,Employee_Name,Department,Job_Title,Age,Gender,Location,Date_of_Joining,Salary_INR,Performance_Rating,Training_Hours,Employment_Status,Email
+E001,Employee 001,Operations,Operations Executive,38.0,Male,Pune,01-04-2020,41000.0,1.0,43,Resigned,employee001@example.com
+E002,Employee 002,HR,Talent Acquisition Associate,23.0,Female,Mumbai,15-08-2025,51000.0,2.0,32,Resigned,employee002@example.com
+E003,Employee 003,HR,HR Executive,55.0,Prefer not to say,Pune,17-04-2025,81000.0,5.0,17,Active,employee003@example.com
+E004,Employee 004,Finance,Financial Analyst,38.0,Male,Pune,28-09-2023,146000.0,3.0,6,Active,employee004@example.com
+E005,Employee 005,Sales,Account Manager,,Non-binary,Mumbai,01-02-2020,117000.0,4.0,34,Active,employee005@example.com
+E006,Employee 006,Sales,Business Development Associate,39.0,Non-binary,Delhi,19-11-2019,48000.0,1.0,2,Active,employee006@example.com
+E007,Employee 007,IT,Data Analyst,27.0,Prefer not to say,Bengaluru,23-11-2019,82000.0,3.0,10,Active,employee007@example.com
+E008,Employee 008,IT,IT Support Specialist,38.0,Female,Delhi,08-05-2021,105000.0,2.0,34,Active,employee008@example.com
+E009,Employee 009,Finance,Financial Analyst,38.0,Male,Bengaluru,08-03-2024,131000.0,1.0,14,Active,employee009@example.com
+E010,Employee 010,IT,Software Engineer,25.0,Male,Delhi,02-07-2023,136000.0,3.0,13,On Leave,employee010@example.com
+E011,Employee 011,Sales,Sales Executive,thirty,Male,Pune,23-02-2024,119000.0,5.0,34,Active,employee011@example.com
+E012,Employee 012,Operations,Team Coordinator,58.0,Prefer not to say,Bengaluru,22-07-2025,52000.0,2.0,32,On Leave,employee012@example.com
+E013,Employee 013,HR,HR Executive,30.0,Male,Hyderabad,12-07-2019,100000.0,1.0,24,On Leave,employee013@example.com
+E014,Employee 014,Marketing,Digital Marketing Analyst,37.0,Female,Mumbai,01-04-2024,111000.0,5.0,48,Active,employee014@example.com
+E015,Employee 015,Operations,Operations Executive,39.0,Prefer not to say,Pune,25-10-2022,82000.0,1.0,46,Active,employee015@example.com
+E016,Employee 016,Marketing,Digital Marketing Analyst,27.0,Non-binary,Delhi,01-01-2021,101000.0,2.0,9,Active,employee016@example.com
+E017,Employee 017,Finance,Payroll Executive,21.0,Non-binary,Hyderabad,18-01-2025,26000.0,1.0,59,Active,employee017@example.com
+E018,Employee 018,IT,Data Analyst,36.0,Female,Mumbai,07-09-2021,,4.0,52,Active,employee018@example.com
+E019,Employee 019,Marketing,Marketing Associate,51.0,Male,Bengaluru,30-05-2020,91000.0,5.0,27,Active,employee019@example.com
+E020,Employee 020,Marketing,Digital Marketing Analyst,40.0,Prefer not to say,Bengaluru,03-04-2021,80000.0,5.0,28,Active,employee020@example.com
+E021,Employee 021,Finance,Accountant,42.0,Female,Delhi,09-07-2021,94000.0,2.0,37,Active,employee021@example.com
+E022,Employee 022,HR,HR Analyst,24.0,Male,Mumbai,18-10-2019,not disclosed,1.0,55,Active,employee022@example.com
+E023,Employee 023,HR,HR Executive,38.0,Prefer not to say,Pune,06-10-2024,93000.0,2.0,46,Resigned,employee023@example.com
+E024,Employee 024,Marketing,Marketing Associate,51.0,Prefer not to say,Pune,20-04-2024,36000.0,1.0,42,On Leave,employee024@example.com
+E025,Employee 025,IT,Software Engineer,50.0,Female,Mumbai,01-10-2023,31000.0,4.0,46,Active,employee025@example.com
+E026,Employee 026,HR,HR Executive,33.0,Prefer not to say,Pune,15-10-2021,78000.0,2.0,17,On Leave,employee026@example.com
+E027,Employee 027,Finance,Financial Analyst,56.0,Female,Mumbai,05-11-2019,107000.0,5.0,53,Active,employee027@example.com
+E028,Employee 028,HR,HR Executive,47.0,Prefer not to say,Hyderabad,26-08-2021,51000.0,4.0,57,Active,employee028@example.com
+E029,Employee 029,,Accountant,45.0,Non-binary,Hyderabad,02-04-2023,60000.0,4.0,44,Resigned,employee029@example.com
+E030,Employee 030,Operations,Operations Executive,33.0,Non-binary,Pune,16-06-2024,147000.0,1.0,37,Resigned,employee030@example.com
+E031,Employee 031,HR,HR Executive,24.0,Prefer not to say,Delhi,08-07-2022,141000.0,5.0,10,Active,employee031@example.com
+E032,Employee 032,Marketing,Marketing Associate,25.0,Female,Pune,25-11-2019,75000.0,1.0,60,Resigned,employee032@example.com
+E033,Employee 033,Finance,Payroll Executive,23.0,Female,Hyderabad,29-06-2025,108000.0,7.0,36,Resigned,employee033@example.com
+E034,Employee 034,IT,Data Analyst,41.0,Male,Bengaluru,04-12-2021,74000.0,2.0,42,Active,employee034@example.com
+E035,Employee 035,Sales,Sales Executive,21.0,Prefer not to say,Delhi,19-07-2022,96000.0,1.0,4,Resigned,employee035@example.com
+E036,Employee 036,Finance,Financial Analyst,29.0,Non-binary,Mumbai,03-09-2024,136000.0,2.0,23,Active,employee036@example.com
+E037,Employee 037,Finance,Payroll Executive,40.0,Female,Delhi,30-11-2023,62000.0,1.0,60,Active,employee037@example.com
+E038,Employee 038,IT,Data Analyst,56.0,Male,Bengaluru,17-04-2020,60000.0,5.0,13,Active,employee038@example.com
+E039,Employee 039,Finance,Payroll Executive,52.0,Non-binary,Mumbai,17-12-2021,35000.0,4.0,53,Active,employee039@example.com
+E040,Employee 040,HR,Talent Acquisition Associate,29.0,Non-binary,Pune,15-01-2019,118000.0,4.0,35,On Leave,employee040@example.com
+E041,Employee 041,Marketing,Marketing Associate,25.0,Male,Delhi,09-02-2019,28000.0,3.0,37,Resigned,employee041@example.com
+E042,Employee 042,Finance,Accountant,23.0,Non-binary,Bengaluru,27-10-2023,139000.0,1.0,57,Active,employee042@example.com
+E043,Employee 043,Finance,Payroll Executive,27.0,Non-binary,Delhi,19-10-2021,137000.0,4.0,39,Active,employee043@example.com
+E044,Employee 044,Finance,Accountant,47.0,Female,Pune,27-10-2020,118000.0,3.0,50,On Leave,employee044@example.com
+E045,Employee 045,Operations,Team Coordinator,31.0,Female,Hyderabad,13-10-2021,135000.0,1.0,54,On Leave,employee045@example.com
+E046,Employee 046,Finance,Financial Analyst,43.0,Non-binary,Pune,28-03-2021,52000.0,,42,Active,employee046@example.com
+E047,Employee 047,Sales,Account Manager,25.0,Non-binary,Bengaluru,06-09-2022,106000.0,5.0,25,Resigned,employee047@example.com
+E048,Employee 048,IT,Data Analyst,37.0,Male,Delhi,24-04-2019,147000.0,3.0,2,Active,employee048@example.com
+E049,Employee 049,Marketing,Content Executive,41.0,Prefer not to say,Delhi,15-11-2023,149000.0,5.0,7,On Leave,employee049@example.com
+E050,Employee 050,Marketing,Content Executive,23.0,Prefer not to say,Mumbai,17-02-2021,90000.0,5.0,43,Active,employee050@example.com
+E051,Employee 051,IT,Data Analyst,42.0,Non-binary,Mumbai,02-11-2023,116000.0,3.0,32,Active,employee051@example.com
+E052,Employee 052,Operations,Team Coordinator,46.0,Non-binary,Delhi,31-07-2023,40000.0,2.0,26,On Leave,employee052@example.com
+E053,Employee 053,Operations,Process Analyst,57.0,Non-binary,Hyderabad,13-12-2020,94000.0,1.0,19,Active,employee053@example.com
+E054,Employee 054,Finance,Payroll Executive,41.0,Prefer not to say,Hyderabad,27-10-2023,80000.0,2.0,32,On Leave,employee054@example.com
+E055,Employee 055,Operations,Process Analyst,26.0,Non-binary,Delhi,26-11-2020,108000.0,5.0,21,Active,employee055@example.com
+E056,Employee 056,Finance,Accountant,33.0,Male,Mumbai,31/13/2022,29000.0,2.0,30,Resigned,employee056@example.com
+E057,Employee 057,HR,Talent Acquisition Associate,57.0,Male,Hyderabad,09-02-2024,87000.0,4.0,15,Active,employee057@example.com
+E058,Employee 058,Operations,Operations Executive,48.0,Male,Pune,23-01-2019,126000.0,5.0,29,Active,employee058@example.com
+E059,Employee 059,Marketing,Marketing Associate,50.0,Male,Hyderabad,17-10-2021,109000.0,5.0,35,Resigned,employee059@example.com
+E060,Employee 060,IT,IT Support Specialist,53.0,Prefer not to say,Delhi,18-12-2023,81000.0,2.0,47,On Leave,employee060@example.com
+E061,Employee 061,Sales,Sales Executive,38.0,Prefer not to say,Pune,27-11-2021,59000.0,4.0,4,Active,employee061@example.com
+E062,Employee 062,Finance,Financial Analyst,41.0,Female,Pune,17-01-2022,43000.0,2.0,24,Active,employee062@example.com
+E063,Employee 063, hr ,Operations Executive,47.0,Prefer not to say,Bengaluru,26-05-2021,93000.0,4.0,26,Active,employee063@example.com
+E064,Employee 064,Finance,Financial Analyst,58.0,Female,Delhi,17-09-2023,72000.0,4.0,0,Active,employee064@example.com
+E065,Employee 065,IT,Software Engineer,55.0,Male,Hyderabad,17-05-2023,52000.0,3.0,27,On Leave,employee065@example.com
+E066,Employee 066,HR,Talent Acquisition Associate,46.0,Male,Hyderabad,12-05-2023,141000.0,2.0,39,Resigned,employee066@example.com
+E067,Employee 067,HR,HR Analyst,57.0,Female,Mumbai,02-06-2023,106000.0,4.0,8,On Leave,employee067@example.com
+E068,Employee 068,Finance,Financial Analyst,45.0,Non-binary,Pune,25-07-2019,82000.0,3.0,21,On Leave,employee068@example.com
+E069,Employee 069,IT,Software Engineer,26.0,Prefer not to say,Mumbai,23-09-2023,119000.0,5.0,3,Active,employee069@example.com
+E070,Employee 070,Finance,Payroll Executive,23.0,Female,,09-10-2019,49000.0,1.0,39,Active,employee070@example.com
+E071,Employee 071,Finance,Financial Analyst,28.0,Male,Hyderabad,01-06-2020,113000.0,3.0,49,Active,employee071@example.com
+E072,Employee 072,Finance,Payroll Executive,28.0,Male,Bengaluru,17-10-2025,37000.0,5.0,1,Active,employee072@example.com
+E073,Employee 073,Marketing,Content Executive,33.0,Female,Delhi,18-03-2023,112000.0,2.0,6,Active,employee073@example.com
+E074,Employee 074,Operations,Operations Executive,57.0,F,Bengaluru,25-09-2025,92000.0,4.0,42,Active,employee074@example.com
+E075,Employee 075,HR,HR Analyst,42.0,Female,Hyderabad,03-09-2024,129000.0,4.0,6,On Leave,employee075@example.com
+E076,Employee 076,IT,IT Support Specialist,30.0,Prefer not to say,Pune,27-02-2024,117000.0,5.0,41,Active,employee076@example.com
+E077,Employee 077,Marketing,Content Executive,50.0,Prefer not to say,Delhi,13-01-2025,58000.0,3.0,54,Active,employee077@example.com
+E078,Employee 078,HR,Talent Acquisition Associate,36.0,Prefer not to say,Delhi,16-02-2022,102000.0,4.0,21,Active,employee078@example.com
+E079,Employee 079,Sales,Sales Executive,52.0,Male,Bengaluru,24-08-2022,126000.0,3.0,21,Active,employee079@example.com
+E080,Employee 080,Marketing,Digital Marketing Analyst,21.0,Male,Mumbai,05-02-2022,54000.0,4.0,31,Resigned,employee080@example.com
+E081,Employee 081,Finance,Payroll Executive,52.0,Prefer not to say,Mumbai,04-05-2024,35000.0,3.0,14,On Leave,employee081@example.com
+E082,Employee 082,Operations,Team Coordinator,58.0,Non-binary,Hyderabad,23-09-2021,94000.0,5.0,22,On Leave,employee082@example.com
+E083,Employee 083,Operations,Team Coordinator,43.0,Prefer not to say,Bengaluru,,63000.0,3.0,14,Active,employee083@example.com
+E084,Employee 084,Operations,Team Coordinator,28.0,Male,Pune,27-02-2021,51000.0,4.0,17,Resigned,employee084@example.com
+E085,Employee 085,Marketing,Content Executive,27.0,Male,Bengaluru,10-09-2025,53000.0,3.0,11,Active,employee085@example.com
+E086,Employee 086,HR,HR Executive,38.0,Female,Mumbai,27-12-2024,94000.0,3.0,44,Active,employee086@example.com
+E087,Employee 087,Operations,Operations Executive,21.0,Non-binary,Hyderabad,03-07-2024,85000.0,4.0,21,Active,employee087@example.com
+E088,Employee 088,HR,Talent Acquisition Associate,28.0,Female,Hyderabad,31-10-2021,86000.0,1.0,36,Active,employee088@example.com
+E089,Employee 089,Finance,Payroll Executive,40.0,Female,Pune,03-09-2020,39000.0,5.0,48,active ,employee089@example.com
+E090,Employee 090,Marketing,Digital Marketing Analyst,35.0,Prefer not to say,Hyderabad,07-09-2025,140000.0,4.0,19,Resigned,employee090@example.com
+E091,Employee 091,Sales,Business Development Associate,24.0,Female,Pune,04-06-2022,104000.0,2.0,16,Active,employee091@example.com
+E092,Employee 092,Finance,Accountant,56.0,Female,Pune,09-09-2021,24000.0,4.0,28,Resigned,employee092@example.com
+E093,Employee 093,Sales,Sales Executive,35.0,Non-binary,Bengaluru,07-04-2022,113000.0,4.0,4,Active,employee093@example.com
+E094,Employee 094,IT,IT Support Specialist,33.0,Prefer not to say,Mumbai,12-08-2025,93000.0,2.0,41,Active,employee094@example.com
+E095,Employee 095,IT,Data Analyst,24.0,Male,Bengaluru,05-08-2020,100000.0,5.0,58,Active,employee095@example.com
+E096,Employee 096,Sales,Account Manager,40.0,Prefer not to say,Bengaluru,24-05-2020,88000.0,5.0,31,On Leave,EMPLOYEE096@EXAMPLE.COM
+E097,Employee 097,HR,HR Executive,48.0,Non-binary,Delhi,15-09-2025,56000.0,1.0,5,Active,employee097@example.com
+E098,Employee 098,Operations,Process Analyst,22.0,Non-binary,Delhi,14-06-2025,29000.0,2.0,30,Resigned,employee098@example.com
+E099,Employee 099,Operations,Team Coordinator,32.0,Prefer not to say,Hyderabad,17-12-2023,148000.0,1.0,30,Active,employee099@example.com
+E100,Employee 100,Sales,Account Manager,27.0,Male,Bengaluru,27-09-2022,76000.0,4.0,18,On Leave,employee100@example.com
+E008,Employee 008,IT,IT Support Specialist,38.0,Female,Delhi,08-05-2021,105000.0,2.0,34,Active,employee008@example.com
+E025,Employee 025,IT,Software Engineer,50.0,Female,Mumbai,01-10-2023,31000.0,4.0,46,Active,employee025@example.com
