@@ -2,7 +2,7 @@
 
 **Project:** HR Data Analyst Internship – Task 1  
 **Author:** Sanchita Pohkar  
-**Domain:** Human Resources Analytics / Data Analytics
+**Domain:** Human Resources Data Analytics
 
 ## Project Overview
 
